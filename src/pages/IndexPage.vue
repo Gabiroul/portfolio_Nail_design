@@ -654,7 +654,7 @@
               <div class="space-y-6">
                 <!-- WhatsApp -->
                 <div
-                  class="flex items-center p-6 bg-gradient-to-r from-green-50 to-green-100 rounded-2xl hover:shadow-lg transition-all duration-300 cursor-pointer"
+                  class="flex items-center p-6 bg-white rounded-2xl hover:shadow-lg transition-all duration-300 cursor-pointer shadow-md border border-green-100"
                   @click="openWhatsApp">
                   <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center mr-4">
                     <q-icon name="chat" class="text-white text-xl" />
@@ -668,7 +668,7 @@
 
                 <!-- Instagram -->
                 <div
-                  class="flex items-center p-6 bg-gradient-to-r from-purple-50 to-pink-100 rounded-2xl hover:shadow-lg transition-all duration-300 cursor-pointer"
+                  class="flex items-center p-6 bg-white rounded-2xl hover:shadow-lg transition-all duration-300 cursor-pointer shadow-md border border-purple-100"
                   @click="openInstagram">
                   <div
                     class="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center mr-4">
@@ -683,7 +683,7 @@
 
                 <!-- Telefone -->
                 <div
-                  class="flex items-center p-6 bg-gradient-to-r from-blue-50 to-blue-100 rounded-2xl hover:shadow-lg transition-all duration-300 cursor-pointer"
+                  class="flex items-center p-6 bg-white rounded-2xl hover:shadow-lg transition-all duration-300 cursor-pointer shadow-md border border-blue-100"
                   @click="callPhone">
                   <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center mr-4">
                     <q-icon name="phone" class="text-white text-xl" />
@@ -696,7 +696,7 @@
                 </div>
 
                 <!-- Localização -->
-                <div class="flex items-center p-6 bg-gradient-to-r from-rose-50 to-pink-100 rounded-2xl">
+                <div class="flex items-center p-6 bg-white rounded-2xl shadow-md border border-rose-100">
                   <div class="w-12 h-12 bg-rose-500 rounded-full flex items-center justify-center mr-4">
                     <q-icon name="location_on" class="text-white text-xl" />
                   </div>
@@ -709,7 +709,7 @@
               </div>
 
               <!-- Horários -->
-              <div class="mt-8 p-6 bg-gradient-to-br from-rose-50 to-pink-50 rounded-2xl">
+              <div class="mt-8 p-6 bg-white rounded-2xl shadow-md border border-rose-100">
                 <h4 class="font-bold text-gray-800 mb-4">Horários de Funcionamento</h4>
                 <div class="space-y-2 text-gray-600">
                   <div class="flex justify-between">
@@ -727,50 +727,52 @@
                 </div>
               </div>
             </div>
-
+            
             <!-- CTA Principal -->
-            <div class="bg-gradient-to-br from-rose-500 to-pink-600 rounded-2xl p-8 text-white text-center">
-              <div class="w-20 h-20 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-6">
+            <div class="bg-white rounded-2xl p-8 text-center shadow-lg border-2 border-rose-200">
+
+              <!-- <div
+                class="w-20 h-20 bg-gradient-to-br from-rose-500 to-pink-600 rounded-full flex items-center justify-center mx-auto mb-6 shadow-md">
                 <q-icon name="schedule" class="text-white text-3xl" />
-              </div>
-              <h3 class="text-3xl font-bold mb-4">Pronta para Transformar suas Unhas?</h3>
-              <p class="text-lg opacity-90 mb-8 leading-relaxed">
+              </div> -->
+              <h3 class="text-3xl font-bold mb-4 text-gradient-brand">Pronta para Transformar suas Unhas?</h3>
+              <p class="text-lg mb-8 leading-relaxed text-gray-600">
                 Agende agora seu horário e experimente a diferença de um trabalho
                 profissional com técnicas avançadas e materiais premium.
               </p>
 
               <!-- Benefícios -->
               <div class="space-y-3 mb-8 text-left">
-                <div class="flex items-center">
-                  <q-icon name="check_circle" class="mr-3" />
+                <div class="flex items-center text-gray-700">
+                  <q-icon name="check_circle" class="mr-3 text-rose-500" />
                   <span>Agendamento rápido e flexível</span>
                 </div>
-                <div class="flex items-center">
-                  <q-icon name="check_circle" class="mr-3" />
+                <div class="flex items-center text-gray-700">
+                  <q-icon name="check_circle" class="mr-3 text-rose-500" />
                   <span>Atendimento personalizado</span>
                 </div>
-                <div class="flex items-center">
-                  <q-icon name="check_circle" class="mr-3" />
+                <div class="flex items-center text-gray-700">
+                  <q-icon name="check_circle" class="mr-3 text-rose-500" />
                   <span>Materiais de primeira qualidade</span>
                 </div>
-                <div class="flex items-center">
-                  <q-icon name="check_circle" class="mr-3" />
+                <div class="flex items-center text-gray-700">
+                  <q-icon name="check_circle" class="mr-3 text-rose-500" />
                   <span>Ambiente higienizado e seguro</span>
                 </div>
-                <div class="flex items-center">
-                  <q-icon name="check_circle" class="mr-3" />
+                <div class="flex items-center text-gray-700">
+                  <q-icon name="check_circle" class="mr-3 text-rose-500" />
                   <span>Satisfação 100% garantida</span>
                 </div>
               </div>
 
               <q-btn @click="agendarHorario"
-                class="bg-white text-rose-500 px-8 py-4 rounded-full text-lg font-bold hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 w-full"
+                class="bg-gradient-brand text-white px-8 py-4 rounded-full text-lg font-bold hover:shadow-xl transition-all duration-300 transform hover:scale-105 w-full"
                 no-caps>
                 <q-icon name="chat" class="mr-2" />
                 Agendar no WhatsApp
               </q-btn>
 
-              <p class="text-sm opacity-75 mt-4">
+              <p class="text-sm text-gray-500 mt-4">
                 Resposta em até 2 horas • 100% gratuito
               </p>
             </div>
@@ -780,23 +782,22 @@
     </section>
 
     <!-- Footer -->
-    <footer class="bg-gray-900 text-white py-12">
+    <footer class="bg-gradient-to-br from-rose-100 to-pink-100 py-12"
+      style="background: linear-gradient(135deg, oklch(0.95 0.03 15), oklch(0.95 0.035 25));">
       <div class="container mx-auto px-6">
         <div class="max-w-6xl mx-auto">
           <div class="grid md:grid-cols-4 gap-8">
             <!-- Logo e Descrição -->
             <div class="md:col-span-2">
               <div class="flex items-center space-x-2 mb-4">
-                <div
-                  class="w-10 h-10 bg-gradient-to-br from-rose-400 to-pink-500 rounded-full flex items-center justify-center">
+                <div class="w-10 h-10 bg-gradient-brand rounded-full flex items-center justify-center shadow-lg">
                   <q-icon name="auto_awesome" class="text-white text-lg" />
                 </div>
-                <span
-                  class="text-2xl font-bold bg-gradient-to-r from-rose-400 to-pink-500 bg-clip-text text-transparent">
+                <span class="text-2xl font-bold text-gradient-brand">
                   Bella Nails
                 </span>
               </div>
-              <p class="text-gray-400 leading-relaxed mb-6">
+              <p class="text-gray-600 leading-relaxed mb-6">
                 Transformando suas unhas em obras de arte com técnicas avançadas,
                 criatividade única e atendimento personalizado. Sua beleza em primeiro lugar.
               </p>
@@ -804,31 +805,18 @@
               <!-- Social Media -->
               <div class="flex space-x-4">
                 <q-btn @click="openInstagram" flat round icon="camera_alt"
-                  class="bg-gradient-to-r from-purple-500 to-pink-500 text-white hover:shadow-lg transition-all duration-300" />
+                  class="bg-gradient-to-r from-purple-400 to-pink-400 text-white hover:shadow-lg transition-all duration-300 shadow-md" />
                 <q-btn @click="openWhatsApp" flat round icon="chat"
-                  class="bg-green-500 text-white hover:shadow-lg transition-all duration-300" />
+                  class="bg-green-400 text-white hover:shadow-lg transition-all duration-300 shadow-md" />
                 <q-btn flat round icon="video_call"
-                  class="bg-red-500 text-white hover:shadow-lg transition-all duration-300" />
+                  class="bg-red-400 text-white hover:shadow-lg transition-all duration-300 shadow-md" />
               </div>
-            </div>
-
-            <!-- Links Rápidos -->
-            <div>
-              <h4 class="font-bold text-lg mb-4">Links Rápidos</h4>
-              <ul class="space-y-2 text-gray-400">
-                <li><a href="#inicio" class="hover:text-rose-400 transition-colors">Início</a></li>
-                <li><a href="#sobre" class="hover:text-rose-400 transition-colors">Sobre</a></li>
-                <li><a href="#servicos" class="hover:text-rose-400 transition-colors">Serviços</a></li>
-                <li><a href="#portfolio" class="hover:text-rose-400 transition-colors">Portfólio</a></li>
-                <li><a href="#depoimentos" class="hover:text-rose-400 transition-colors">Depoimentos</a></li>
-                <li><a href="#contato" class="hover:text-rose-400 transition-colors">Contato</a></li>
-              </ul>
             </div>
 
             <!-- Contato -->
             <div>
-              <h4 class="font-bold text-lg mb-4">Contato</h4>
-              <ul class="space-y-2 text-gray-400">
+              <h4 class="font-bold text-lg mb-4 text-brand">Contato</h4>
+              <ul class="space-y-2 text-gray-600">
                 <li class="flex items-center">
                   <q-icon name="location_on" class="mr-2" />
                   Rua das Flores, 123
@@ -847,12 +835,25 @@
                 </li>
               </ul>
             </div>
+
+            <!-- Links Rápidos -->
+            <div>
+              <h4 class="font-bold text-lg mb-4 text-brand">Links Rápidos</h4>
+              <ul class="space-y-2 text-gray-600">
+                <li><a href="#inicio" class="hover:text-brand transition-colors">Início</a></li>
+                <li><a href="#sobre" class="hover:text-brand transition-colors">Sobre</a></li>
+                <li><a href="#servicos" class="hover:text-brand transition-colors">Serviços</a></li>
+                <li><a href="#portfolio" class="hover:text-brand transition-colors">Portfólio</a></li>
+                <li><a href="#depoimentos" class="hover:text-brand transition-colors">Depoimentos</a></li>
+                <li><a href="#contato" class="hover:text-brand transition-colors">Contato</a></li>
+              </ul>
+            </div>
           </div>
 
           <!-- Copyright -->
-          <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+          <div class="border-t border-rose-200 mt-8 pt-8 text-center text-gray-600">
             <p>&copy; 2025 Bella Nails Studio. Todos os direitos reservados.</p>
-            <p class="mt-2 text-sm">Desenvolvido com ❤️ para realçar sua beleza natural.</p>
+            <p class="mt-2 text-sm text-brand">Desenvolvido com ❤️ para realçar sua beleza natural.</p>
           </div>
         </div>
       </div>
