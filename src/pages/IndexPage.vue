@@ -11,7 +11,7 @@
               <q-icon name="auto_awesome" class="text-white text-lg" />
             </div>
             <span class="text-2xl font-bold text-gradient-brand">
-              Bella Nails
+              Clarac Nails
             </span>
           </div>
 
@@ -73,10 +73,10 @@
           <div class="text-center md:text-left">
             <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
               <span class="text-gradient-brand">
-                Isabella
+                Clara
               </span>
               <br>
-              <span class="text-highlight">Martins</span>
+              <span class="text-highlight">Evelyn</span>
             </h1>
             <p class="text-xl md:text-2xl text-brand mb-4 font-light">
               Nail Designer Especialista
@@ -105,8 +105,9 @@
           <div class="flex justify-center md:justify-end">
             <div class="relative">
               <div
-                class="w-80 h-80 md:w-96 md:h-96 bg-gradient-to-br from-rose-400 to-pink-500 rounded-full flex items-center justify-center shadow-2xl">
-                <q-icon name="auto_awesome" class="text-white text-8xl" />
+                class="w-80 h-80 md:w-96 md:h-96 bg-gradient-to-br from-rose-400 to-pink-500 rounded-full flex items-center justify-center shadow-2xl overflow-hidden">
+                <img src="/nailDesign.png" alt="Nail Design Clara Evelyn"
+                  class="w-full h-full object-cover rounded-full" />
               </div>
               <!-- Floating Elements -->
               <div
@@ -115,7 +116,7 @@
               </div>
               <div
                 class="absolute -bottom-4 -left-4 w-16 h-16 bg-gradient-to-br from-pink-400 to-rose-500 rounded-full shadow-lg flex items-center justify-center animate-pulse">
-                <q-icon name="star" class="text-white text-xl" />
+                <q-icon name="star" class="text-xl" />
               </div>
             </div>
           </div>
@@ -150,8 +151,9 @@
             <div class="flex justify-center">
               <div class="relative">
                 <div
-                  class="w-80 h-80 bg-gradient-to-br from-rose-100 to-pink-100 rounded-2xl flex items-center justify-center shadow-xl">
-                  <q-icon name="person" class="text-rose-400 text-8xl" />
+                  class="w-80 h-80 bg-gradient-to-br from-rose-100 to-pink-100 rounded-2xl flex items-center justify-center shadow-xl overflow-hidden">
+                  <img src="/proficional.png" alt="Clara Evelyn - Nail Designer Profissional"
+                    class="w-full h-full object-cover rounded-2xl" />
                 </div>
                 <!-- Decorative Elements -->
                 <div
@@ -165,7 +167,7 @@
 
             <!-- Content -->
             <div>
-              <h3 class="text-3xl font-bold text-brand mb-6">Isabella Martins</h3>
+              <h3 class="text-3xl font-bold text-brand mb-6">Clara Evelyn</h3>
               <p class="text-lg text-gray-600 mb-6 leading-relaxed">
                 Com mais de 5 anos de experiência no universo do nail design, transformei minha paixão
                 pela arte em unhas em uma carreira dedicada à excelência e inovação.
@@ -727,7 +729,7 @@
                 </div>
               </div>
             </div>
-            
+
             <!-- CTA Principal -->
             <div class="bg-white rounded-2xl p-8 text-center shadow-lg border-2 border-rose-200">
 
